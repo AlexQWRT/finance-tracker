@@ -70,3 +70,7 @@ e.g. `VITE_GOOGLE_CLIENT_ID`.
 > **Note:** Service workers require a secure context (HTTPS) except on `localhost`.
 > Caddy provides automatic HTTPS (Let's Encrypt) for real domains; for local
 > testing, `localhost` and the default `:80` site are served over plain HTTP.
+
+## License
+
+[MIT](LICENSE)

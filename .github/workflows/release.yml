@@ -1,0 +1,48 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build & publish release
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Unit tests
+        run: npm test
+
+      - name: Build (hosted PWA)
+        run: npm run build
+
+      - name: Build (single-file)
+        run: npm run build:single
+
+      - name: Package artifacts
+        run: |
+          cp dist-single/index.html finance-tracker-standalone.html
+          (cd dist && zip -q -r ../finance-tracker-pwa.zip .)
+
+      - name: Create GitHub release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create "${{ github.ref_name }}" \
+            --title "${{ github.ref_name }}" \
+            --generate-notes \
+            finance-tracker-standalone.html \
+            finance-tracker-pwa.zip
