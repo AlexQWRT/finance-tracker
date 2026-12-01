@@ -1,0 +1,19 @@
+# Local development: `docker compose up`
+# Vite dev server with hot reload on http://localhost:5173
+services:
+  finance-tracker:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    container_name: finance-tracker-dev
+    ports:
+      - "5173:5173"
+    environment:
+      - NODE_ENV=development
+      - VITE_GOOGLE_CLIENT_ID=${VITE_GOOGLE_CLIENT_ID:-}
+      - VITE_FX_API=${VITE_FX_API:-https://api.frankfurter.app}
+    volumes:
+      # Mount the source tree for hot reload; keep container's node_modules.
+      - .:/app
+      - /app/node_modules
+    command: npm run dev -- --host 0.0.0.0

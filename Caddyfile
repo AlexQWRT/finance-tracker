@@ -1,0 +1,18 @@
+:80 {
+	root * /usr/share/caddy
+
+	# gzip (add `zstd` for extra compression on Caddy >= 2.8)
+	encode gzip
+
+	# Hashed, immutable build assets
+	@assets path /assets/*
+	header @assets Cache-Control "public, max-age=31536000, immutable"
+
+	# Service worker and manifest: never cached aggressively
+	header /sw.js Cache-Control "no-cache, no-store, must-revalidate"
+	header /manifest.webmanifest Cache-Control "no-cache"
+
+	# SPA fallback to index.html
+	try_files {path} /index.html
+	file_server
+}

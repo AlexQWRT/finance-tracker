@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-single
+.git
+.gitignore
+*.log
+.env
+.env.local
+.env.*.local
+README.md

@@ -1,0 +1,14 @@
+# Production build: `docker compose -f docker-compose.prod.yml up --build`
+# Builds the static bundle and serves it with Caddy on http://localhost:8080
+services:
+  finance-tracker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        VITE_GOOGLE_CLIENT_ID: ${VITE_GOOGLE_CLIENT_ID:-}
+        VITE_FX_API: ${VITE_FX_API:-https://api.frankfurter.app}
+    container_name: finance-tracker
+    ports:
+      - "8080:80"
+    restart: unless-stopped

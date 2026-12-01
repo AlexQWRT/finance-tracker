@@ -1,0 +1,289 @@
+{
+  "app": {
+    "name": "Finance Tracker",
+    "tagline": "Offline-first personal finance"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "accounts": "Accounts",
+    "transactions": "Transactions",
+    "categories": "Categories",
+    "settings": "Settings"
+  },
+  "common": {
+    "add": "Add",
+    "edit": "Edit",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "reset": "Reset",
+    "back": "Back",
+    "archive": "Archive",
+    "archived": "Archived",
+    "restore": "Restore",
+    "search": "Search",
+    "language": "Language",
+    "none": "None",
+    "name": "Name",
+    "amount": "Amount",
+    "date": "Date",
+    "note": "Note",
+    "tags": "Tags",
+    "currency": "Currency",
+    "kind": "Kind",
+    "color": "Color",
+    "category": "Category",
+    "subtype": "Subtype",
+    "account": "Account",
+    "select": "Select…",
+    "loading": "Loading…",
+    "close": "Close",
+    "uncategorized": "Uncategorized"
+  },
+  "pages": {
+    "dashboard": {
+      "title": "Dashboard",
+      "subtitle": "Overview of your finances"
+    },
+    "accounts": {
+      "title": "Accounts",
+      "subtitle": "Manage your accounts and currencies"
+    },
+    "transactions": {
+      "title": "Transactions",
+      "subtitle": "Income, expenses, transfers and splits"
+    },
+    "categories": {
+      "title": "Categories",
+      "subtitle": "Categories and their subtypes"
+    },
+    "settings": {
+      "title": "Settings",
+      "subtitle": "Backup, sync and preferences"
+    }
+  },
+  "account": {
+    "kind": {
+      "cash": "Cash",
+      "bank": "Bank",
+      "card": "Card",
+      "investment": "Investment",
+      "other": "Other"
+    }
+  },
+  "accounts": {
+    "add": "Add account",
+    "addTitle": "Add account",
+    "editTitle": "Edit account",
+    "totalBalance": "Total balance",
+    "unconverted": "Some balances could not be converted to the base currency (missing exchange rate).",
+    "count": "Accounts: {{count}}",
+    "showArchived": "Show archived",
+    "hideArchived": "Hide archived",
+    "empty": "No accounts yet. Add your first account to get started.",
+    "initialBalance": "Initial balance",
+    "latestBalance": "Latest balance",
+    "unnamed": "Unnamed account",
+    "setBalance": "Set balance",
+    "setBalanceHint": "Enter the actual balance. The difference is recorded as a correction transaction.",
+    "currentBalance": "Current balance",
+    "correctionNote": "Balance correction"
+  },
+  "categories": {
+    "add": "Add category",
+    "addTitle": "Add category",
+    "editTitle": "Edit category",
+    "income": "Income",
+    "expense": "Expense",
+    "empty": "No categories yet.",
+    "addSubtype": "Add subtype",
+    "addSubtypeTitle": "Add subtype",
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "unnamed": "Unnamed"
+  },
+  "tx": {
+    "kind": {
+      "income": "Income",
+      "expense": "Expense",
+      "transfer": "Transfer",
+      "split": "Split",
+      "adjustment": "Adjustment"
+    },
+    "new": {
+      "title": "New transaction",
+      "subtitle": "Choose a type and enter the details"
+    },
+    "editTitle": "Edit transaction",
+    "add": "Add transaction",
+    "filters": "Filters",
+    "name": "Name",
+    "namePlaceholder": "e.g. Weekly groceries",
+    "split": "Split",
+    "adjustmentHint": "Balance correction",
+    "from": "From account",
+    "to": "To account",
+    "fromAmount": "Amount",
+    "toAmount": "Amount",
+    "exchangeRate": "Rate",
+    "fee": "Fee",
+    "fromBalance": "{{account}}: {{balance}}",
+    "toBalance": "{{account}}: {{balance}}",
+    "fetchRate": "Fetch live rate",
+    "fxFailed": "Could not fetch a live rate.",
+    "tagsPlaceholder": "comma, separated, tags",
+    "searchPlaceholder": "Search transactions…",
+    "filter": {
+      "all": "All kinds",
+      "allAccounts": "All accounts",
+      "allCategories": "All categories",
+      "reset": "Reset",
+      "apply": "Apply"
+    },
+    "details": "Details",
+    "parts": "parts",
+    "expand": "Expand parts",
+    "addPart": "Add part",
+    "splitTotal": "Total",
+    "empty": "No transactions yet."
+  },
+  "confirm": {
+    "deleteTransactionTitle": "Delete transaction?",
+    "deleteTransactionMessage": "This transaction will be permanently deleted. This cannot be undone.",
+    "deleteRecurringTitle": "Delete recurring transaction?",
+    "deleteRecurringMessage": "This recurring transaction will be permanently deleted.",
+    "deleteSubtypeTitle": "Delete category?",
+    "deleteSubtypeMessage": "\"{{name}}\" will be removed. This cannot be undone.",
+    "unsavedTitle": "Discard unsaved changes?",
+    "unsavedMessage": "You have unsaved changes. If you leave, they will be lost.",
+    "discard": "Discard",
+    "stay": "Stay",
+    "resetTitle": "Reset all data?",
+    "resetMessage": "This will permanently delete all accounts, transactions, categories and repeating transactions, then restore the default categories. This cannot be undone."
+  },
+  "recurring": {
+    "title": "Repeating transactions",
+    "subtitle": "Automatically scheduled income, expenses and transfers",
+    "add": "Add recurring",
+    "addTitle": "New recurring transaction",
+    "editTitle": "Edit recurring transaction",
+    "empty": "No repeating transactions yet.",
+    "paused": "Paused",
+    "pause": "Pause",
+    "resume": "Resume",
+    "since": "since",
+    "until": "until",
+    "generated": "Auto-generated",
+    "makeRepeating": "Make repeating",
+    "schedule": "Schedule",
+    "frequency": "Frequency",
+    "interval": "Every N",
+    "startDate": "Starts on",
+    "endDate": "Ends on (optional)",
+    "active": "Active",
+    "every": "Every",
+    "freq": {
+      "daily": "Daily",
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "yearly": "Yearly"
+    },
+    "unit": {
+      "daily": "days",
+      "weekly": "weeks",
+      "monthly": "months",
+      "yearly": "years"
+    }
+  },
+  "dashboard": {
+    "totalBalance": "Total balance",
+    "income": "Income",
+    "expense": "Expense",
+    "net": "Net",
+    "period": {
+      "week": "Week",
+      "month": "Month",
+      "year": "Year",
+      "all": "All",
+      "custom": "Custom"
+    },
+    "from": "From",
+    "to": "To",
+    "unconverted": "Some amounts could not be converted to the base currency (missing exchange rate).",
+    "balanceOverTime": "Balance over time",
+    "incomeVsExpense": "Income vs expense",
+    "spendingByCategory": "Spending by category",
+    "noExpenses": "No expenses in this period."
+  },
+  "settings": {
+    "baseCurrency": "Base currency",
+    "baseCurrencyHint": "Used for aggregated totals across accounts with different currencies.",
+    "autoCurrency": "Auto (first account)",
+    "languageHint": "Choose the interface language.",
+    "appearance": "Appearance",
+    "appearanceHint": "Theme and accent color.",
+    "themeLabel": "Theme",
+    "theme": {
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "accentLabel": "Accent color",
+    "accent": {
+      "default": "Neutral",
+      "blue": "Blue",
+      "green": "Green",
+      "purple": "Purple",
+      "rose": "Rose"
+    },
+    "resetData": "Reset all data",
+    "resetDataDesc": "Delete all your data and restore the default categories.",
+    "dataReset": "All data has been reset.",
+    "backup": "Backup",
+    "backupDesc": "Export your data to a JSON file or import and merge a previous backup.",
+    "export": "Export backup",
+    "import": "Import backup",
+    "conflictTitle": "Import result",
+    "added": "Added",
+    "updated": "Updated",
+    "ignored": "Ignored (older)",
+    "deleted": "Deleted",
+    "drive": "Google Drive sync",
+    "driveDesc": "Back up to Google Drive and restore on any device.",
+    "notConfigured": "Google Drive sync is not configured. Set VITE_GOOGLE_CLIENT_ID to enable it.",
+    "authorize": "Connect Google Drive",
+    "authorized": "Connected",
+    "chooseFolder": "Choose folder",
+    "currentFolder": "Current folder",
+    "noFolder": "Root (My Drive)",
+    "lastSync": "Last synced",
+    "upload": "Back up & upload",
+    "downloadLatest": "Download & import",
+    "uploaded": "Uploaded {{name}}",
+    "noBackups": "No backups found in the selected folder.",
+    "imported": "Backup imported.",
+    "backupFiles": "Backups in folder",
+    "importFile": "Import",
+    "useRoot": "Use My Drive root",
+    "upToRoot": "Up to root",
+    "noFolders": "No folders here.",
+    "select": "Select"
+  },
+  "errors": {
+    "generic": "Something went wrong.",
+    "genericTitle": "Something went wrong",
+    "reload": "Try again",
+    "backup": {
+      "invalid": "That file is not a valid backup."
+    },
+    "drive": {
+      "notConfigured": "Google Drive sync is not configured.",
+      "authFailed": "Google sign-in failed.",
+      "cancelled": "Sign-in was cancelled.",
+      "gisLoadFailed": "Could not load Google sign-in.",
+      "unauthorized": "Authorization expired. Please connect again.",
+      "requestFailed": "Google Drive request failed."
+    }
+  }
+}
