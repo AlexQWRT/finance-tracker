@@ -7,6 +7,11 @@ import { viteSingleFile } from "vite-plugin-singlefile";
 // index.html that can be opened directly from disk (no server, no service worker).
 export default defineConfig({
   plugins: [react(), viteSingleFile()],
+  define: {
+    // Marks this build as the standalone single-file bundle so the router uses
+    // hash-based navigation (works when opened from disk via `file://`).
+    "import.meta.env.VITE_SINGLE_FILE": JSON.stringify("true"),
+  },
   resolve: {
     alias: {
       "@": fileURLToPath(new URL("./src", import.meta.url)),

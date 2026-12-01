@@ -1,4 +1,5 @@
-import { createBrowserRouter, Navigate } from "react-router-dom";
+import { createBrowserRouter, createHashRouter, Navigate } from "react-router-dom";
+import { shouldUseHashRouter } from "./router-mode";
 import App from "./App";
 import AccountsPage from "@/pages/AccountsPage";
 import CategoriesPage from "@/pages/CategoriesPage";
@@ -12,8 +13,13 @@ import RecurringPage from "@/pages/RecurringPage";
 /**
  * Data-router configuration. The app uses a data router (rather than a plain
  * <BrowserRouter>) so pages can use `useBlocker` for unsaved-changes guards.
+ *
+ * The standalone single-file build is opened straight from disk (`file://`) or
+ * served without an SPA history fallback, where `history.pushState` on path
+ * changes breaks navigation. In that case we fall back to a hash router so all
+ * navigation stays on the single `index.html` (e.g. `#/dashboard`).
  */
-export const router = createBrowserRouter([
+const routes = [
   {
     path: "/",
     element: <App />,
@@ -33,4 +39,13 @@ export const router = createBrowserRouter([
       { path: "*", element: <Navigate to="/dashboard" replace /> },
     ],
   },
-]);
+];
+
+const isStandalone = shouldUseHashRouter(
+  import.meta.env.VITE_SINGLE_FILE,
+  typeof window !== "undefined" ? window.location.protocol : ""
+);
+
+export const router = isStandalone
+  ? createHashRouter(routes)
+  : createBrowserRouter(routes);
